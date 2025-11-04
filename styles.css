@@ -1,0 +1,225 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Element Selectors */
+body {
+  background: linear-gradient(135deg, #f0f9ff, #e0f7fa);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 30px;
+  line-height: 1.6;
+  color: #333;
+}
+
+h1, h2, p {
+  color: darkslategray;
+}
+
+/* ID Selector */
+#intro {
+  background-color: #e0f7fa;
+  padding: 20px;
+  border-left: 5px solid teal;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Class Selectors */
+.skill {
+  background-color: #d1f7d6;
+  padding: 6px 10px;
+  margin: 4px;
+  display: inline-block;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.skill:hover {
+  background-color: #b2ebf2;
+  transform: translateY(-2px);
+}
+
+/* ---------------------------------
+   2. Attribute Selectors
+---------------------------------- */
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 250px;
+  padding: 8px;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+
+a[target="_blank"] {
+  color: teal;
+  text-decoration: none;
+}
+
+/* ---------------------------------
+   3. Pseudo Selectors
+---------------------------------- */
+a:hover, button:hover {
+  background-color: teal;
+  color: white;
+}
+
+.projects li:first-child {
+  background-color: #fff3e0; /* highlight first project */
+  border-left: 5px solid orange;
+  padding-left: 10px;
+}
+
+h2::before {
+  content: "▸ ";
+  color: teal;
+  font-weight: bold;
+}
+
+/* ---------------------------------
+   4. Contextual Selectors
+---------------------------------- */
+.skills li {
+  font-weight: 500;
+}
+
+.projects > li {
+  list-style-type: none;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.skills + .projects {
+  margin-top: 40px;
+}
+
+/* General sibling example */
+h2 ~ ul {
+  margin-top: 10px;
+}
+
+/* ---------------------------------
+   5. CSS Cascading Example
+---------------------------------- */
+/* Element sets color */
+p { color: gray; }
+
+/* Class overrides */
+.text-blue { color: blue; }
+
+/* ID overrides both element and class */
+#intro p {
+  color: darkblue; /* takes precedence due to higher specificity */
+}
+
+/* Comment: ID > Class > Element */
+
+/* ---------------------------------
+   6. CONTACT SECTION (Improved)
+---------------------------------- */
+.contact {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.contact h2 {
+  text-align: center;
+  color: rgba(0, 107, 128, 0.973);
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.contact-info li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.contact-info a {
+  /* color: teal; */
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+
+/* FORM STRUCTURE */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* Interactive hover/focus effects */
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: teal;
+  box-shadow: 0 0 5px rgba(0, 128, 128, 0.4);
+}
+
+/* Message box */
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Submit button styling */
+button {
+  background-color: teal;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+  background-color: #00796b;
+  transform: translateY(-2px);
+}
+
+/* ---------------------------------
+   7. Footer & Spacing (Optional enhancement)
+---------------------------------- */
+.contact li {
+  margin-bottom: 8px;
+}
